@@ -1,6 +1,6 @@
 # Lexicon v2 (Local Mac Backend)
 
-Local vocabulary capture pipeline replacing the ngrok + cloud-heavy Apps Script setup:
+A local vocabulary capture pipeline:
 
 ```
 macOS Shortcut v2
@@ -33,7 +33,7 @@ Fill in `.env`:
 1. Open your Google Apps Script project and replace `Code.gs` with `apps_script/Code.gs`.
 2. Go to **Project Settings → Script Properties** and add:
    - `LEXICON_SECRET` = *(same value as `APPS_SCRIPT_SECRET` in `.env`)*
-3. Click **Deploy → New deployment** (Web App, *Execute as: Me*, *Who has access: Anyone*) so the previously exposed URL is rotated.
+3. Click **Deploy → New deployment** (Web App, *Execute as: Me*, *Who has access: Anyone*).
 4. Paste the new `/exec` URL into `APPS_SCRIPT_URL` in `.env`.
 
 > Columns in `Lexicon database` are mapped dynamically by **header name** in `apps_script/Code.gs`, so moving columns in Google Sheets will never break writes again.
@@ -58,5 +58,5 @@ Follow `SHORTCUT_V2.md` to update your macOS Shortcut.
 With your local Kokoro server running:
 ```bash
 /opt/homebrew/bin/python3 lexicon.py backfill-audio \
-  mould teeming sycophantic vapid antipathy bedrock coalesce comfortingly yoking memorialise
+  firstword secondword
 ```
