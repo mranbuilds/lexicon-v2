@@ -58,5 +58,5 @@ Follow `SHORTCUT_V2.md` to update your macOS Shortcut.
 With your local Kokoro server running:
 ```bash
 /opt/homebrew/bin/python3 lexicon.py backfill-audio \
-  firstword secondword
+  mould teeming sycophantic vapid antipathy bedrock coalesce comfortingly yoking memorialise
 ```
