@@ -53,4 +53,4 @@ Delete everything else below Action 3 and add one **Run Shell Script** action:
   ```
   *(In Shortcuts, click inside the quotes after `--source ` and insert your **`SourceApp`** variable!)*
 
-That's it! Everything else (notes dialog, Gemini + local Kokoro TTS, Google Sheet save, preview popup, and Anki flashcard + embedded audio) happens automatically.
+That's it! Everything else (notes dialog, word analysis + local Kokoro TTS, Google Sheet save, preview popup, and Anki flashcard + embedded audio) happens automatically.

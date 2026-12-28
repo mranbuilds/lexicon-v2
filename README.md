@@ -7,7 +7,7 @@ macOS Shortcut v2
    │  (stdin JSON: text, notes, source)
    ▼
 lexicon.py (pure Python 3 stdlib, zero pip deps)
-   ├──► Gemini API (word analysis, IPA, Persian translation)
+   ├──► Language model API (word analysis, IPA, Persian translation)
    ├──► Local Kokoro TTS (http://127.0.0.1:<port>/tts -> ~/LexiconAudio/*.wav)
    ├──► Thin Secured Apps Script Writer -> Google Sheet (header-aware, newest-first)
    └──► AnkiConnect (127.0.0.1:8765) -> embeds local .wav + creates flashcard
@@ -25,7 +25,7 @@ Generate a secret token for your Apps Script writer:
 /opt/homebrew/bin/python3 -c "import secrets; print(secrets.token_urlsafe(32))"
 ```
 Fill in `.env`:
-- `GEMINI_API_KEY`: your Gemini API key
+- `GEMINI_API_KEY`: your API key for word analysis
 - `KOKORO_URL`: your local Kokoro TTS endpoint (e.g. `http://127.0.0.1:8880/tts` or `http://127.0.0.1:8000/tts`)
 - `APPS_SCRIPT_SECRET`: the random token you just generated
 
