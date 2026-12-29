@@ -1,5 +1,9 @@
 # Lexicon v2 (Local Mac Backend)
 
+![Lexicon v2: select a word, add a note, then save it to a sheet and Anki](demo.gif)
+
+*A drawing that shows how it works, not a screen recording.*
+
 A local vocabulary capture pipeline:
 
 ```
